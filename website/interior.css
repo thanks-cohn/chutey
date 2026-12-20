@@ -154,3 +154,12 @@ body.interior {
   .interior .support-art {position: static; transform: none; width: 72px; height: 72px; margin: 0 0 14px;}
   .interior .setup-panel, .interior .checksum-panel, .interior .about-features, .interior .feature-tail {padding: 20px;}
 }
+/* On a phone the primary action sits opposite the wordmark, not on a
+   lonely third navigation row. The four ordinary links flow beneath it. */
+@media(max-width: 480px) {
+  .interior header {position: relative;}
+  .interior nav .button.small {
+    position: absolute; top: 18px; right: var(--gutter);
+    min-height: 37px; display: inline-flex; align-items: center;
+  }
+}
