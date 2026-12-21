@@ -163,3 +163,7 @@ body.interior {
     min-height: 37px; display: inline-flex; align-items: center;
   }
 }
+
+/* Match the landing-page circular brand mark on the public interior pages. */
+.interior:is(.page-about-time,.page-all-features,.page-support,.page-privacy,.page-404) .brand-art {border:2px solid #dfc47d;border-radius:50%;background:#fff0bd !important;}
+.interior:is(.page-about-time,.page-all-features,.page-support,.page-privacy,.page-404) .brand-art img,.interior .support-art img {position:absolute;inset:0;min-width:0;min-height:0;max-width:100%;max-height:100%;object-fit:contain;object-position:center;}
